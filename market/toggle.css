@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #000;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.dark-mode {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+}
+
+.dark-mode .card {
+    background: #2c2c2c;
+    color: #fff;
+}
+
+.dark-mode .card-price {
+    color: #00e676;
+}
+
+.dark-mode .card-button {
+    background-color: #6a5acd;
+}
+
+.dark-mode .card-button:hover {
+    background-color: #7b68ee;
+}
+
+.dark-mode .category-buttons button {
+    background-color: #444;
+    color: #fff;
+}
+
+.dark-mode .category-buttons button:hover {
+    background-color: #666;
+}
